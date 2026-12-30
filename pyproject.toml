@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a2a-task-lifecycle-fsm-verifier"
+version = "0.1.0"
+description = "Verifies Agent-to-Agent (A2A) task state machine transitions, artifact chunk append/lastChunk streaming integrity, and terminal-state immutability"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+a2a-task-lifecycle-fsm-verifier = "a2a_task_lifecycle_fsm_verifier.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["a2a_task_lifecycle_fsm_verifier*"]
